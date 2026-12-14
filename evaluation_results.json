@@ -1,0 +1,64 @@
+{
+  "persistence_verified": true,
+  "collection_chunk_count": 100,
+  "llm_provider": "ollama",
+  "llm_model": "qwen3:8b",
+  "top_k": 5,
+  "distance_threshold": 0.68,
+  "relative_margin": 0.12,
+  "results": [
+    {
+      "id": "Q1",
+      "question": "According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?",
+      "expected_answer": "1. Swamin (The Sovereign Ruler or King), 2. Amatya (The Council of Ministers and High Officials), 3. Janapada (The Territory and its Settled Population), 4. Durga (The Fortified Capital and Defensive Strongholds), 5. Kosha (The Royal Treasury and Financial Reserves), 6. Danda or Bala (The Standing Army and Coercive Authority), 7. Mitra (The Steadfast Foreign Ally)",
+      "expected_source": "Page 8",
+      "actual_answer": "According to the Saptanga theory section of the provided text, the seven constituent limbs (Prakritis) of a sovereign state are:\n1. Swamin (The Sovereign Ruler or King)\n2. Amatya (The Council of Ministers and High Officials)\n3. Janapada (The Territory and its Settled Population)\n4. Durga (The Fortified Capital and Defensive Strongholds)\n5. Kosha (The Royal Treasury and Financial Reserves)\n6. Danda or Bala (The Standing Army and Coercive Authority)\n7. Mitra (The Steadfast Foreign Ally)",
+      "actual_sources": [
+        "Page 8 (page_8_chunk_0)"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q2",
+      "question": "In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?",
+      "expected_answer": "[not found]",
+      "expected_source": "[]",
+      "actual_answer": "[not found]",
+      "actual_sources": [],
+      "passed": true
+    },
+    {
+      "id": "Q3",
+      "question": "How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?",
+      "expected_answer": "3 categories — 1. Nisrishtarthah (Plenipotentiary Ambassador), 2. Parimitarthah (Envoy Extraordinary), 3. Shasanaharah (Royal Messenger or Bearer of Dispatches)",
+      "expected_source": "Page 19",
+      "actual_answer": "Three categories of envoys (Dutas) are identified in the text according to their level of authority. Their designations are: Nisrishtarthah, Parimitarthah, and Shasanaharah.",
+      "actual_sources": [
+        "Page 19 (page_19_chunk_0)"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q4",
+      "question": "What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?",
+      "expected_answer": "A tortoise (kurma) drawing its head and limbs entirely inside its protective shell",
+      "expected_source": "Page 36",
+      "actual_answer": "The metaphor used in Chapter 2 of the provided text to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects is that of a tortoise (kurma) drawing its head and limbs entirely inside its protective shell.",
+      "actual_sources": [
+        "Page 36 (page_36_chunk_0)"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q5",
+      "question": "Which political coalition won the 2024 Indian General Election?",
+      "expected_answer": "[not found]",
+      "expected_source": "[]",
+      "actual_answer": "[not found]",
+      "actual_sources": [],
+      "passed": true
+    }
+  ],
+  "passed_count": 5,
+  "total_count": 5
+}

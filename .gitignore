@@ -1,0 +1,11 @@
+# Local secrets and environment
+.env
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS metadata
+.DS_Store
